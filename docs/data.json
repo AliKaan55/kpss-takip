@@ -1,84 +1,6 @@
 {
- "updated": "2026-12-06T14:09+00:00",
+ "updated": "2026-12-07T16:38+00:00",
  "postings": [
-  {
-   "source": "OMÜ KPSS-B İlanları",
-   "title": "İzmir Büyükşehir Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (30 Kasım-04 Aralık 2026)",
-   "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/%C4%B0zmir%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2830%20Kas%C4%B1m-04%20Aral%C4%B1k%202026%29.pdf ",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "status": "okunamadi",
-   "reason": "İndirilemedi: 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/%C4%B0zmir%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2830%20Kas%C4%B1m-04%20Aral%C4%B1k%202026%29.pdf%20",
-   "mins": [],
-   "snippet": "",
-   "iller": [
-    "İzmir"
-   ]
-  },
-  {
-   "source": "OMÜ KPSS-B İlanları",
-   "title": "Kültür ve Turizm Bakanlığı Türkiye Turizm Tanıtım ve Geliştirme Ajansı Personel Alım İlanı (03 Kasım-04 Aralık 2026)",
-   "url": "https://tga.gov.tr/kariyer ",
-   "start": "2026-11-03",
-   "end": "2026-12-04",
-   "status": "okunamadi",
-   "reason": "İndirilemedi: 404 Client Error: Not Found for url: https://tga.gov.tr/kariyer%20",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Karabağlar (İzmir) Belediye Başkanlığı Sözleşmeli Personel (Mühendis (Çevre) Alım İlanı (30 Kasım-04 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=9ff8772a-9434-42fb-84ad-f8080f79640d ",
-   "start": "2026-11-30",
-   "end": "2026-12-04",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": [
-    "İzmir"
-   ]
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Bartın Üniversitesi Sözleşmeli Personel (Büro Personeli) Alım İlanı (20 Kasım-05 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0dee67ed-656b-4fa2-9ffd-deb7672253b8 ",
-   "start": "2026-11-20",
-   "end": "2026-12-05",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": [
-    "Bartın"
-   ]
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Adalet Bakanlığı Adli Tıp Kurumu Başkanlığı Sözleşmeli Personel (Mühendis (Makime, Kimya, Bilgisayar), Kimyager, Biolog, Hemşire, Laborant, Tekniker, Sağlık Teknikeri, Büro Personeli) Alım İlanı (30 Kasım-06 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=dc97ce1e-dce0-408a-a785-682c4656435e ",
-   "start": "2026-11-30",
-   "end": "2026-12-06",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Doğu Karadeniz Kalkınma Ajansı Personel (Uzman) Alım İlanı (23 Kasım-06 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=35749108-46fb-4b62-bc89-3700f1525802 ",
-   "start": "2026-11-23",
-   "end": "2026-12-06",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
   {
    "source": "OMÜ Sözleşmeli Personel İlanları",
    "title": "Ankara Yıldırım Beyazıt Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı (23 Kasım-07 Aralık 2026)",
@@ -344,6 +266,20 @@
    "iller": []
   },
   {
+   "source": "OMÜ Sözleşmeli Personel İlanları",
+   "title": "İstanbul Üniversitesi-Cerrahpaşa Sözleşmeli Personel (Hemşire) Alım İlanı (05-22 Aralık 2026)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=30316ddf-e3f1-47a3-8bed-5b994ccd26f4 ",
+   "start": "2026-12-05",
+   "end": "2026-12-22",
+   "status": "manuel",
+   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
+   "mins": [],
+   "snippet": "",
+   "iller": [
+    "İstanbul"
+   ]
+  },
+  {
    "source": "OMÜ KPSS-B İlanları",
    "title": "Ula (Muğla) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (21-23 Aralık 2026)",
    "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Ula%20%28Mu%C4%9Fla%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2821-23%20Aral%C4%B1k%202026%29.pdf ",
@@ -399,6 +335,20 @@
   },
   {
    "source": "OMÜ KPSS-B İlanları",
+   "title": "Zeytinburnu (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (11-13 Ocak 2027)",
+   "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Zeytinburnu%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2811-13%20Ocak%202027%29.pdf ",
+   "start": "2027-01-11",
+   "end": "2027-01-13",
+   "status": "okunamadi",
+   "reason": "İndirilemedi: 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Zeytinburnu%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2811-13%20Ocak%202027%29.pdf%20",
+   "mins": [],
+   "snippet": "",
+   "iller": [
+    "İstanbul"
+   ]
+  },
+  {
+   "source": "OMÜ KPSS-B İlanları",
    "title": "Mucur (Kırşehir) Belediye Başkanlığı Personel (Memur) Alım İlanı (18-20 Ocak 2027)",
    "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Mucur%20%28K%C4%B1r%C5%9Fehir%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Memur%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2818-20%20Ocak%202027%29.pdf ",
    "start": "2027-01-18",
@@ -410,17 +360,31 @@
    "iller": [
     "Kırşehir"
    ]
+  },
+  {
+   "source": "OMÜ Sözleşmeli Personel İlanları",
+   "title": "Safranbolu (Karabük) Belediye Başkanlığı Sözleşmeli Personel (Şehir Plancısı) Alım İlanı (25-27 Ocak 2027)",
+   "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/4-b-soezlesmeli-personel-alim-ilanlari/Safranbolu%20%28Karab%C3%BCk%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20S%C3%B6zle%C5%9Fmeli%20Personel%20%28%C5%9Eehir%20Planc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2825-27%20Ocak%202027%29.pdf ",
+   "start": "2027-01-25",
+   "end": "2027-01-27",
+   "status": "okunamadi",
+   "reason": "İndirilemedi: 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/4-b-soezlesmeli-personel-alim-ilanlari/Safranbolu%20%28Karab%C3%BCk%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20S%C3%B6zle%C5%9Fmeli%20Personel%20%28%C5%9Eehir%20Planc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2825-27%20Ocak%202027%29.pdf%20",
+   "mins": [],
+   "snippet": "",
+   "iller": [
+    "Karabük"
+   ]
   }
  ],
  "errors": [
   "Mucur (Kırşehir) Belediye Başkanlığı Personel (Memur) Alım İlanı (18-20 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Mucur%20%28K%C4%B1r%C5%9Fehir%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Memur%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2818-20%20Ocak%202027%29.pdf%20",
+  "Zeytinburnu (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (11-13 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Zeytinburnu%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2811-13%20Ocak%202027%29.pdf%20",
   "Bursa Büyükşehir Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (04-08 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Bursa%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2804-08%20Ocak%202027%29.pdf%20",
   "Ula (Muğla) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (21-23 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Ula%20%28Mu%C4%9Fla%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2821-23%20Aral%C4%B1k%202026%29.pdf%20",
   "Bergama (İzmir) Belediye Başkanlığı Personel (Memur) Alım İlanı (09-11 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Bergama%20%28%C4%B0zmir%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Memur%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2809-11%20Aral%C4%B1k%202026%29.pdf%20",
   "Gaziosmanpaşa (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (07-11 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Gaziosmanpa%C5%9Fa%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2807-11%20Aral%C4%B1k%202026%29.pdf%20",
   "Eyyübiye (Şanlıurfa) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (07-10 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Eyy%C3%BCbiye%20%28%C5%9Eanl%C4%B1urfa%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2807-10%20Aral%C4%B1k%202026%29.pdf%20",
-  "İzmir Büyükşehir Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (30 Kasım-04 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/%C4%B0zmir%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2830%20Kas%C4%B1m-04%20Aral%C4%B1k%202026%29.pdf%20",
-  "Kültür ve Turizm Bakanlığı Türkiye Turizm Tanıtım ve Geliştirme Ajansı Personel Alım İlanı (03 Kasım-04 Aralık 2026): 404 Client Error: Not Found for url: https://tga.gov.tr/kariyer%20",
+  "Safranbolu (Karabük) Belediye Başkanlığı Sözleşmeli Personel (Şehir Plancısı) Alım İlanı (25-27 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/4-b-soezlesmeli-personel-alim-ilanlari/Safranbolu%20%28Karab%C3%BCk%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20S%C3%B6zle%C5%9Fmeli%20Personel%20%28%C5%9Eehir%20Planc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2825-27%20Ocak%202027%29.pdf%20",
   "Başyayla (Karaman) Belediye Başkanlığı Sözleşmeli Personel (Mühendis (İnşaat)) Alım İlanı (06-08 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/4-b-soezlesmeli-personel-alim-ilanlari/Ba%C5%9Fyayla%20%28Karaman%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20S%C3%B6zle%C5%9Fmeli%20Personel%20%28M%C3%BChendis%20%28%C4%B0n%C5%9Faat%29%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2806-08%20Ocak%202027%29.pdf%20"
  ]
 }
