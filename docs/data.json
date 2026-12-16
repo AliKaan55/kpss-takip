@@ -1,54 +1,6 @@
 {
- "updated": "2026-12-14T21:58+00:00",
+ "updated": "2026-12-16T00:54+00:00",
  "postings": [
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Türk-Alman Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı (30 Kasım-14 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=7cc8cb95-4799-4879-a104-8362bf62ca4d ",
-   "start": "2026-11-30",
-   "end": "2026-12-14",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Selçuk Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı (27 Kasım-14 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=20b04c08-a1a3-4c86-93e3-f6876db3a74f ",
-   "start": "2026-11-27",
-   "end": "2026-12-14",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Dışişleri Bakanlığı Avrupa Birliği Başkanlığı Sözleşmeli Personel (Destek Personeli (Şoför)) Alım İlanı (27 Kasım-14 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=add4bb83-a310-4b00-9f8b-6771300863f5 ",
-   "start": "2026-11-27",
-   "end": "2026-12-14",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Zafer Kalkınma Ajansı Personel (Uzman) Alım İlanı (25 Kasım-14 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=6e7cd2e5-b3d8-4c95-916b-6e1ff234b0b0 ",
-   "start": "2026-11-25",
-   "end": "2026-12-14",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
   {
    "source": "OMÜ Sözleşmeli Personel İlanları",
    "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel (Mühendis (Elektirk-Elektronik, İnşaat, Harita, Makine), Tekniker (İnşaat), Büro Personeli) Alım İlanı (03-17 Aralık 2026)",
@@ -249,12 +201,48 @@
   },
   {
    "source": "OMÜ Sözleşmeli Personel İlanları",
+   "title": "Adalet Bakanlığı Sözleşmeli Bilişim Personeli Alım İlanı (15-29 Aralık 2026)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=362da3b6-7f28-42d7-abb0-fd8c9d7ceee2 ",
+   "start": "2026-12-15",
+   "end": "2026-12-29",
+   "status": "manuel",
+   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
+   "mins": [],
+   "snippet": "",
+   "iller": []
+  },
+  {
+   "source": "OMÜ Sözleşmeli Personel İlanları",
+   "title": "Adalet Bakanlığı Sözleşmeli Personel (Mühendis) Alım İlanı (15-29 Aralık 2026)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=53df86f7-69bf-484f-819f-3ae498355b41",
+   "start": "2026-12-15",
+   "end": "2026-12-29",
+   "status": "manuel",
+   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
+   "mins": [],
+   "snippet": "",
+   "iller": []
+  },
+  {
+   "source": "OMÜ Sözleşmeli Personel İlanları",
    "title": "Gazi Üniversitesi Sözleşmeli Personel (Mühendis (Bilgisayar), Koruma ve Güvenlik Görevlisi, Tekniker (İnşaat), Sağlık Teknikeri (İlk ve Acil Yardım)) Alım İlanı (14-29 Aralık 2026)",
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746 ",
    "start": "2026-12-14",
    "end": "2026-12-29",
-   "status": "okunamadi",
-   "reason": "İndirilemedi: 503 Server Error: Service Unavailable for url: https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746%20",
+   "status": "manuel",
+   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
+   "mins": [],
+   "snippet": "",
+   "iller": []
+  },
+  {
+   "source": "OMÜ Sözleşmeli Personel İlanları",
+   "title": "Hacettepe Üniversitesi Sözleşmeli Bilişim Personeli Alım İlanı (15-30 Aralık 2026)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=55f1bfc2-2536-4118-a2e9-70d470bbcc50 ",
+   "start": "2026-12-15",
+   "end": "2026-12-30",
+   "status": "manuel",
+   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
    "mins": [],
    "snippet": "",
    "iller": []
@@ -347,7 +335,6 @@
   "Zeytinburnu (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (11-13 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Zeytinburnu%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2811-13%20Ocak%202027%29.pdf%20",
   "Bursa Büyükşehir Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (04-08 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Bursa%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2804-08%20Ocak%202027%29.pdf%20",
   "Ula (Muğla) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (21-23 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Ula%20%28Mu%C4%9Fla%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2821-23%20Aral%C4%B1k%202026%29.pdf%20",
-  "Gazi Üniversitesi Sözleşmeli Personel (Mühendis (Bilgisayar), Koruma ve Güvenlik Görevlisi, Tekniker (İnşaat), Sağlık Teknikeri (İlk ve Acil Yardım)) Alım İlanı (14-29 Aralık 2026): 503 Server Error: Service Unavailable for url: https://kariyerkapisi.gov.tr/IlanDetay?i=445bafe2-59af-4147-8dc8-0c895c85c746%20",
   "Safranbolu (Karabük) Belediye Başkanlığı Sözleşmeli Personel (Şehir Plancısı) Alım İlanı (25-27 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/4-b-soezlesmeli-personel-alim-ilanlari/Safranbolu%20%28Karab%C3%BCk%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20S%C3%B6zle%C5%9Fmeli%20Personel%20%28%C5%9Eehir%20Planc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2825-27%20Ocak%202027%29.pdf%20",
   "Başyayla (Karaman) Belediye Başkanlığı Sözleşmeli Personel (Mühendis (İnşaat)) Alım İlanı (06-08 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/4-b-soezlesmeli-personel-alim-ilanlari/Ba%C5%9Fyayla%20%28Karaman%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20S%C3%B6zle%C5%9Fmeli%20Personel%20%28M%C3%BChendis%20%28%C4%B0n%C5%9Faat%29%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2806-08%20Ocak%202027%29.pdf%20"
  ]
