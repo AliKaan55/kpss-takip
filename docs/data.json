@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-16T15:47+00:00",
+ "updated": "2026-12-18T10:57+00:00",
  "postings": [
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Karayolları Genel Müdürlüğü Sözleşmeli Personel (Mühendis (Elektirk-Elektronik, İnşaat, Harita, Makine), Tekniker (İnşaat), Büro Personeli) Alım İlanı (03-17 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=8b27a0d4-9c23-4999-92f2-90964dfa52f2 ",
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
   {
    "source": "OMÜ KPSS-B İlanları",
    "title": "Hakimler ve Savcılar Kurulu Personel (İstatistikçi, Veri Hazırlama ve Kontrol İşletmeni) Alım İlanı (14-18 Aralık 2026)",
@@ -181,6 +169,18 @@
    "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=0e649e12-a1b8-4d2f-a855-540f983ac98e",
    "start": "2026-11-26",
    "end": "2026-12-25",
+   "status": "manuel",
+   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
+   "mins": [],
+   "snippet": "",
+   "iller": []
+  },
+  {
+   "source": "OMÜ Sözleşmeli Personel İlanları",
+   "title": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü Sözleşmeli Bilişim Personeli Alım İlanı (17-27 Aralık 2026)",
+   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=5136b022-b233-438f-bba7-6bcfa2c22b13",
+   "start": "2026-12-17",
+   "end": "2026-12-27",
    "status": "manuel",
    "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
    "mins": [],
@@ -398,9 +398,24 @@
    "iller": [
     "Mersin"
    ]
+  },
+  {
+   "source": "OMÜ KPSS-B İlanları",
+   "title": "Kadıköy (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (15-19 Mart 2027)",
+   "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Kad%C4%B1k%C3%B6y%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2815-19%20Mart%202027%29.pdf ",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "status": "okunamadi",
+   "reason": "İndirilemedi: 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Kad%C4%B1k%C3%B6y%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2815-19%20Mart%202027%29.pdf%20",
+   "mins": [],
+   "snippet": "",
+   "iller": [
+    "İstanbul"
+   ]
   }
  ],
  "errors": [
+  "Kadıköy (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (15-19 Mart 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Kad%C4%B1k%C3%B6y%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2815-19%20Mart%202027%29.pdf%20",
   "Mersin Büyükşehir Belediye Başkanlığı Personel (İtfaiye Eri) Alım İlanı (15-19 Şubat 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Mersin%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28%C4%B0tfaiye%20Eri%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2815-19%20%C5%9Eubat%202027%29.pdf%20",
   "Konya Büyükşehir Belediye Başkanlığı Personel (Mühendis, Mimar, İç Mimar, Şehir Plancısı, Tekniker, Memur) Alım İlanı (09-11 Şubat 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Konya%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28M%C3%BChendis,%20Mimar,%20%C4%B0%C3%A7%20Mimar,%20%C5%9Eehir%20Planc%C4%B1s%C4%B1,%20Tekniker,%20Memur%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2809-11%20%C5%9Eubat%202027%29.pdf%20",
   "Konya Büyükşehir Belediye Başkanlığı Personel (İtfaiye Eri) Alım İlanı (25-29 Ocak 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Konya%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28%C4%B0tfaiye%20Eri%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2825-29%20Ocak%202027%29.pdf%20",
