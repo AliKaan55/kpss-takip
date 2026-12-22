@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-21T12:34+00:00",
+ "updated": "2026-12-22T12:24+00:00",
  "postings": [
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Selçuk Üniversitesi Sözleşmeli Personel (Hemşire, Diyetisyen, Sağlık Teknikeri (Diş Protez) Alım İlanı (04-21 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=f175acc7-8a3a-4916-8ecf-d26c5189ebe1",
-   "start": "2026-12-04",
-   "end": "2026-12-21",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
-  {
-   "source": "OMÜ Sözleşmeli Personel İlanları",
-   "title": "Cumhurbaşkanlığı Savunma Sanayii Başkanlığı Proje Bazlı Sözleşmeli Personel Alım İlanı (20 Kasım-21 Aralık 2026)",
-   "url": "https://kariyerkapisi.gov.tr/IlanDetay?i=41353f9d-7dda-4b65-b2ba-de6bf8e72f54",
-   "start": "2026-11-20",
-   "end": "2026-12-21",
-   "status": "manuel",
-   "reason": "Bu ilan PDF değil, kurumun kendi sitesinde; elle kontrol edin.",
-   "mins": [],
-   "snippet": "",
-   "iller": []
-  },
   {
    "source": "OMÜ Sözleşmeli Personel İlanları",
    "title": "Alanya Alaaddin Keykubat Üniversitesi Sözleşmeli Personel (Psikolog, Mühendis (Makine), Tekniker (Biyomedikal Cihaz Teknolojisi), Sağlık Teknikeri, Büro Personeli) Alım İlanı (08-22 Aralık 2026)",
@@ -142,11 +118,11 @@
   {
    "source": "OMÜ KPSS-B İlanları",
    "title": "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı Personel (Komiser Yardımcısı) Alım İlanı (23-28 Aralık 2026)",
-   "url": "https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Emniyet%20Genel%20M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20Polis%20Akademisi%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Komiser%20Yard%C4%B1mc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2823-28%20Aral%C4%B1k%202026%29.pdf ",
+   "url": "https://www.pa.edu.tr/duyuru/2026-yili-8-donem-paem-sivil-kaynakli-adaylarin-giris-sinavi-duyurusu ",
    "start": "2026-12-23",
    "end": "2026-12-28",
    "status": "okunamadi",
-   "reason": "İndirilemedi: 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Emniyet%20Genel%20M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20Polis%20Akademisi%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Komiser%20Yard%C4%B1mc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2823-28%20Aral%C4%B1k%202026%29.pdf%20",
+   "reason": "İndirilemedi: HTTPSConnectionPool(host='www.pa.edu.tr', port=443): Max retries exceeded with url: /duyuru/2026-yili-8-donem-paem-sivil-kaynakli-adaylarin-giris-sinavi-duyurusu%20 (Caused by NameResolutionError(\"HTTPSConnection(host='www.pa.edu.tr', port=443): Failed to resolve 'www.pa.edu.tr' ([Errno -3] Temporary failure in name resolution)\"))",
    "mins": [],
    "snippet": "",
    "iller": []
@@ -403,7 +379,7 @@
   }
  ],
  "errors": [
-  "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı Personel (Komiser Yardımcısı) Alım İlanı (23-28 Aralık 2026): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Emniyet%20Genel%20M%C3%BCd%C3%BCrl%C3%BC%C4%9F%C3%BC%20Polis%20Akademisi%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Komiser%20Yard%C4%B1mc%C4%B1s%C4%B1%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2823-28%20Aral%C4%B1k%202026%29.pdf%20",
+  "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı Personel (Komiser Yardımcısı) Alım İlanı (23-28 Aralık 2026): HTTPSConnectionPool(host='www.pa.edu.tr', port=443): Max retries exceeded with url: /duyuru/2026-yili-8-donem-paem-sivil-kaynakli-adaylarin-giris-sinavi-duyurusu%20 (Caused by NameResolutionError(\"HTTPSConnection(host='www.pa.edu.tr', port=443): Failed to resolve 'www.pa.edu.tr' ([Errno -3] Temporary failure in name resolution)\"))",
   "Kadıköy (İstanbul) Belediye Başkanlığı Personel (Zabıta Memuru) Alım İlanı (15-19 Mart 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Kad%C4%B1k%C3%B6y%20%28%C4%B0stanbul%29%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28Zab%C4%B1ta%20Memuru%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2815-19%20Mart%202027%29.pdf%20",
   "Mersin Büyükşehir Belediye Başkanlığı Personel (İtfaiye Eri) Alım İlanı (15-19 Şubat 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Mersin%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28%C4%B0tfaiye%20Eri%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2815-19%20%C5%9Eubat%202027%29.pdf%20",
   "Konya Büyükşehir Belediye Başkanlığı Personel (Mühendis, Mimar, İç Mimar, Şehir Plancısı, Tekniker, Memur) Alım İlanı (09-11 Şubat 2027): 404 Client Error: Not Found for url: https://mezun.omu.edu.tr/tr/is-hayati/is-staj/kpss-b-ilanlari/Konya%20B%C3%BCy%C3%BCk%C5%9Fehir%20Belediye%20Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1%20Personel%20%28M%C3%BChendis,%20Mimar,%20%C4%B0%C3%A7%20Mimar,%20%C5%9Eehir%20Planc%C4%B1s%C4%B1,%20Tekniker,%20Memur%29%20Al%C4%B1m%20%C4%B0lan%C4%B1%20%2809-11%20%C5%9Eubat%202027%29.pdf%20",
